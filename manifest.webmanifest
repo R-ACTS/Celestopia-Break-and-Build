@@ -1,0 +1,12 @@
+{
+  "name": "Celestopia: Break and Build",
+  "short_name": "Celestopia: Break and Build",
+  "id": "com.example.gamename",
+  "description": "Destroy Thing to help The Angels Build Their Civilization in this Incremental City-Builder in Satifying way.\n\n1. Destroy\n2. Collect\n3. Build\n4. Help Angels\n5. Get Stronger by Upgrade\n6. More House More Power\n\nThis 30Mins++ Long Demo. There will be more thing to come, more feature, more Angels, more Building type, and more Map Level. I wish to have Feedback so i can build the Game in Better State. \n\nAnd if you love Incremental City-Builder Genre be sure to try this. cause it has Management, Building, A Sense of Simulation, (and Crafting SOOn). this Game Have REAL Progression. it Doesn't Have Prestige System, and Skill Tree. making it Unique For Incremental Games.\n\nControl:\nLeft Mouse Button = For Mouse Interactions\nRght Mous Button = To Cancel most Actions\nH = Flip Objects\n\nI Hope you liked the game and Follow my Social Media Like Discord, Instagram, X, and Youtube for Updates! \nThank You For Reading!",
+  "orientation": "landscape",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "black",
+  "categories": ["games", "entertainment"],
+  "icons": []
+}
